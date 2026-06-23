@@ -154,13 +154,13 @@ Advanced-Password-Checker/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/advanced-password-checker.git
+git clone https://github.com/eanbarasan05/PRODIGY_CS_03.git password_checker
 ```
 
 ### 2️⃣ Navigate to Project Folder
 
 ```bash
-cd advanced-password-checker
+cd password_checker
 ```
 
 ### 3️⃣ Run Application
